@@ -40,3 +40,5 @@ where -boot causes the phenotypes of individuals to be shuffled randomly. The "-
 
 Note that --pcut 1 is used; this is to insist that GeDI select all supplied SNPs, assumed to be pre-selected and written to "file.bed." Otherwise, GeDI will calculate IL p-values of the SNPs, which will turn out to be close to 1 because of -boot, and reject most of them. 
 
+***
+[Up](Home)
