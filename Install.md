@@ -25,6 +25,6 @@ Note that the mpi compiler and its options may differ based on the system. Refer
 
 
 ***
-[Up](home)
+[Up](Home)
 
-[Next](usage)
+[Next](Usage)
