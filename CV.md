@@ -44,7 +44,7 @@ The CL prediction works similarly:
     $ gedi -cl -pr --par file.par --pcut 1 --bfile file --out cl.rsk
 
 which will write the disease risk of each individuals in the test set to "cl.rsk" in the same format as in IL.
-Note however that "--pcut 1" was used to select all SNPs. This is because CL parameter inference result ("file.par") would have been on a pre-selected SNP set, and one would do prediction on a test data ("file.bed" etc), which should normally contain the _same set of SNPs. It is assumed that the parameter file contains SNPs previously selected from the same data, and the rs# of the SNPs read from the parameter file is used to form a subset of genotype data. If a SNP named in the parameter file cannot be found in the tped data file, an error will occur. This search will also assume that the SNPs in parameter file appear in the same order as in the data file: to be safe, always use the same data file for both inference and prediction. 
+Note however that "--pcut 1" was used to select all SNPs. This is because CL parameter inference result ("file.par") would have been on a pre-selected SNP set, and one would do prediction on a test data ("file.bed" etc), which should normally contain the same set of SNPs. It is assumed that the parameter file contains SNPs previously selected from the same data, and the rs# of the SNPs read from the parameter file is used to form a subset of genotype data. If a SNP named in the parameter file cannot be found in the tped data file, an error will occur. This search will also assume that the SNPs in parameter file appear in the same order as in the data file: to be safe, always use the same data file for both inference and prediction. 
 
 Because the SNP selection will be based on parameter file, p-value cutoff is not used and --pcut will be ignored if present. This procedure will also use the Î± parameter read from the parameter file for prediction, which assumes the test set has the same case/control composition as the training set. If a different prevalence is desired for prediction, use the option "--prev 0.1" and the program will recalculate prediction Î± parameter based on the prescribed and training set prevalences. 
 
@@ -55,7 +55,7 @@ More often, one has a single data set and wishes to perform cross-validation usi
     $ gedi -il -pr --bfile file --pcut 1e-20
     $ gedi -cl -pr --bfile file --pcut 1e-10
 
-In cross-validation, case and control samples are divided into _k_ (â€œmultiplicityâ€) equal subsets, from which _k_ training/test set pairs are formed:
+In cross-validation, case and control samples are divided into _k_ ("multiplicity") equal subsets, from which _k_ training/test set pairs are formed:
 
                 case                            control
                 |---------------------------|   |------------------------------|
