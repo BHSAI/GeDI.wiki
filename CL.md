@@ -48,7 +48,7 @@ Tolerance and maximum iteration are changed by
 
 (these are defaults), respectively. Use these when the inference appears to hang or numerical problems are suspected.
 
-The PL option is parallelized; when run on multi-processors with mpirun, the scaling will be close to linear.
+The PL option is parallelized; when run on multiple processors with mpirun, the scaling will be close to linear.
 
 ####2. Mean field (MF)
 
