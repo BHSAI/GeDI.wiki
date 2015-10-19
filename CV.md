@@ -13,11 +13,11 @@ For IL prediction, one reads a result file (option --par file.par) and specifies
 
     $ gedi -il -pr --par file.par --tped file.tped --tfam file.tfam --pcut 1.0e-7
 
-The parameter file "file.par" is a GeDI output from a separate analysis. Note that parameters must be in IL parameter format. The program reads the parameters and constructs a disease risk model. The "--pcut" option is used to select a subset of SNPs for this process based on a p-value cutoff, which is specified by the option
+The parameter file "file.par" is a GeDI output from a separate analysis. Note that parameters must be in IL parameter format. The program reads the parameters and constructs a disease risk model. The option 
 
     --pcut 1.0e-7
 
-The default is 0.05/(no. of SNPs), which corresponds to the Bonferroni correction. Only SNPs with p-values below (or equal to) the cutoff are included in the model. To include all of them, use 
+is used to select a subset of SNPs for this process based on a p-value cutoff; e.g., all SNPs with IL p-value < 1e-7. The default is 0.05/(no. of SNPs), which corresponds to the Bonferroni correction. Only SNPs with p-values below (or equal to) the cutoff are included in the model. To include all of them, use 
 
     --pcut 1.0
 
