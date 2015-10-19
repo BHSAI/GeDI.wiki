@@ -41,12 +41,12 @@ be sure to set it in prediction as well.
 
 The CL prediction works similarly:
 
-    $ gedi -cl -pr --par file.par --pcut 1 --bfile file --out cl.rsk
+    $ gedi -cl -pr --par file.par --bfile file --out cl.rsk
 
 which will write the disease risk of each individuals in the test set to "cl.rsk" in the same format as in IL.
-Note however that "--pcut 1" was used to select all SNPs. This is because CL parameter inference result ("file.par") would have been on a pre-selected SNP set, and one would do prediction on a test data ("file.bed" etc) based on the same set of SNPs. If a SNP named in the parameter file cannot be found in the test data file, an error will occur. This search will also assume that the SNPs in parameter file appear in the same order as in the data file. 
+However, p-value cutoff is not used and all SNPs in "file.bed" will be included. This is because CL parameter inference result ("file.par") would have been on a pre-selected SNP set, and one would do prediction on a test data ("file.bed" etc) based on the same set of SNPs. If a SNP named in the parameter file cannot be found in the test data file, an error will occur. This search will also assume that the SNPs in parameter file appear in the same order as in the data file. 
 
-Because the SNP selection will be based on parameter file, p-value cutoff is not used and --pcut will be ignored if present. This procedure will also use the Î± parameter read from the parameter file for prediction, which assumes the test set has the same case/control composition as the training set. If a different prevalence is desired for prediction, use the option "--prev 0.1" and the program will recalculate prediction Î± parameter based on the prescribed and training set prevalences. 
+Because the SNP selection will be based on parameter file, p-value cutoff is not used and --pcut will be ignored if present. This procedure will also use the alpha parameter read from the parameter file for prediction, which assumes the test set has the same case/control composition as the training set. If a different prevalence is desired for prediction, use the option "--prev 0.1" and the program will recalculate prediction alpha parameter based on the prescribed and training set prevalences. 
 
 ###2. Cross-validation
 
