@@ -56,7 +56,7 @@ The mean field option is specified by
 
     -mf
 
-This option can be applied to large data sets (m up to thousands) with some compromises in bias and variance. It employs a regularization parameter epsilon = [0,1] that controls the relative importance of interactions. The IL limit is reached with epsilon = 0, and epsilon = 1 corresponds to the full interaction limit. It is specified with 
+This option can be applied to large data sets (_m_ up to thousands) with some compromises in bias and variance. It employs a regularization parameter epsilon = [0,1] that controls the relative importance of interactions. The IL limit is reached with epsilon = 0, and epsilon = 1 corresponds to the full interaction limit. It is specified with 
 
     --eps 0.1 
 
