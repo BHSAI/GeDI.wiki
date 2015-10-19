@@ -45,16 +45,16 @@ Three models are supported for allelic effects (a=major allele, A=minor allele):
 
   See PLINK web [site](http://pngu.mgh.harvard.edu/~purcell/plink/) for more details. In GeDI, only phenotypes are used (coded 1=control, 2=case). The file "file.tped" lists genotypes of each SNP per line:
 
-    Chr#   SNP_ID    dist   pos(bp)  Ind1_A1 Ind1_A2  â€¦ indN_A1 indN_A2
+    Chr#   SNP_ID    dist   pos(bp)  Ind1_A1 Ind1_A2  ... indN_A1 indN_A2
 
   For example,
 
-    1      rs311560  0      743268   T T  G T  â€¦  T T
-    1      rs121219  0      766409   G A  A A  â€¦  A A
+    1      rs311560  0      743268   T T  G T  ...  T T
+    1      rs121219  0      766409   G A  A A  ...  A A
 
-  The two files have to be consistent. It is required that alleles are coded as T, C, A, G. Other letters will be interpreted as â€œmissing.â€ These files are specified using
+  The two files have to be consistent. It is required that alleles are coded as T, C, A, G. Other letters will be interpreted as "missing." These files are specified using
 
-    --tped file.tped â€“-tfam file.tfam
+    --tped file.tped --tfam file.tfam
 
   By default, major/minor alleles will be defined with respect to the allele frequencies over the pooled (case and control combined) sample. Alternatively, they can be defined with respect to control group only by specifying
 
