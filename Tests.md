@@ -36,6 +36,7 @@ where -boot causes the phenotypes of individuals to be shuffled randomly. The "-
      while [ $n -le 100 ]; do
        $ gedi -cl --bfile file --pcut 1 -boot --seed ${n} -qij
        $ mv gedi.qij gedi_${n}.qij
+       let n=n+1
      done
 
 Note the use of "--pcut 1"; this is to insist that GeDI select all supplied SNPs, assumed to be pre-selected and written to "file.bed." Otherwise, GeDI will calculate IL p-values of the SNPs, which will turn out to be close to 1 because of -boot, and reject most of them. 
