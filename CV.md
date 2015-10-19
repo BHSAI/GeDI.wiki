@@ -73,7 +73,7 @@ In cross-validation, case and control samples are divided into _k_ ("multiplicit
     test        |------|                        |-------|
 
 
-If the no. of individuals n in case/control groups is not a multiple of _k_, the subset size is floor(_n/k_), with the final subset size slightly larger. The multiplicity can be specified using the option
+If the number of individuals _n_ in case/control groups is not a multiple of _k_, the subset size is floor(_n/k_), with the final subset size slightly larger. The multiplicity can be specified using the option
 
 	--cv 5
 
