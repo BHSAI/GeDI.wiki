@@ -39,7 +39,7 @@ for lambda1, lambda2, respectively (these are defaults). For the latter, multipl
 
     --ld 1e-3 0.01 0.1
 
-to repeat the analysis with different conditions. When multiple values are used, the parameter sets for these values will be concatenated into the output file. This feature is useful when examining the performance of the model with a range of different penalizer values, and can be combined with cross-validation.
+to repeat the analysis with different conditions. When multiple values are used, the parameter sets for these values will be concatenated into the output file. This feature is useful when examining the performance of the model with a range of different penalizer values, and can be combined with [cross-validation](CV).
 
 Tolerance and maximum iteration are changed by 
 
