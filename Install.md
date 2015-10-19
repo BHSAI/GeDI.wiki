@@ -1,6 +1,6 @@
 ##1. Installation
 
-The program can be downloaded from GeDI homepage, <http://github.com/hwoo/GeDI>.
+The program can be downloaded from GeDI homepage, <http://github.com/hjwoo/GeDI>.
 
 On Linux/Unix machines, the package can be unzipped and compiled as follows:
 
