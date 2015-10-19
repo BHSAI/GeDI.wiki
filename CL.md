@@ -30,7 +30,7 @@ The default is pseudo-likelihood maximization, specified by
 
     -pseudo
 
-which can be applied to fairly large data sets without difficulty (m can be up to hundreds or more). It employs penalizer (lambda1, lambda2), each acting on field h (single-locus) and coupling J (interaction) parameters. They are specified by options such as
+which can be applied to fairly large data sets without difficulty (the number of SNPs _m_ can be up to hundreds or more). It employs penalizer (lambda1, lambda2), each acting on field h (single-locus) and coupling J (interaction) parameters. They are specified by options such as
 
     --lh 0
     --ld 0.1
