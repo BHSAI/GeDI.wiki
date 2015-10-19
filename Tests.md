@@ -32,7 +32,7 @@ To estimate interaction p-values, one can first perform the q_ij calculation abo
 where -boot causes the phenotypes of individuals to be shuffled randomly. The "--seed 1" option sets the random number seed (positive integer). This process needs to be repeated many times to construct the null distribution of each q_ij value. One can use a shell script varying the argument of --seed like this:
 
      $!/bin/bash
-     set n=1
+     n=1
      while [ $n -le 100 ]; do
        $ gedi -cl --bfile file --pcut 1 -boot --seed ${n} -qij
        $ mv gedi.qij gedi_${n}.qij
