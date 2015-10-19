@@ -69,7 +69,7 @@ One may choose to do an exact enumeration (EE) DDA by specifying the option
      -ee 
 
 This is the most accurate method but the computational cost scales exponentially with the number of SNPs _m_; execution time will become impractical for _m_ much larger than ~20. Use a p-value cutoff (e.g., "--pcut 1e-7") to reduce the SNP number. EE is useful when trying to validate other approximate treatments (PL or MF). It uses the same penalizing parameters (lambda1, lambda2) as PL with the same syntax. Site and interaction [tests](Tests)
-can also be performed to calculate partial p-values of loci and interactions. These values from EE will be more accurate than PL, but considerably slower.
+can also be performed to calculate partial p-values of loci and interactions. These values from EE, if it is feasible to calculate them, will be more accurate than PL.
 
 ####4. Logistic regression (LR)
 
