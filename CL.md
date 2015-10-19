@@ -60,7 +60,7 @@ This option can be applied to large data sets (_m_ up to thousands) with some co
 
     --eps 0.1 
 
-(default). Although CL should become IL with "--eps 0", the outcomes will not be exactly same because in CL, missing genotypes are counted as major alleles, and MF includes one prior count of individual with uniform genotype frequencies to avoid singularity. One can experiment with different values or use cross-validation to find an optimal condition.
+(default). Although CL should become IL with "--eps 0", the outcomes will not be exactly same because in CL, missing genotypes are counted as major alleles, and MF includes one prior count of individual with uniform genotype frequencies to avoid singularity. One can experiment with different values or use [cross-validation](CV) to find an optimal condition.
 
 ####3. Exact enumeration (EE)
 
