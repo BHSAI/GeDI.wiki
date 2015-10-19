@@ -10,8 +10,8 @@ where options preceded by a single hyphen work by themselves, and those with two
 
 There are two main options specifying the analysis class (either one must be present):
 
-    --il    Independent loci (IL) analysis. Each SNP is treated independent of others.
-    --cl    Collective loci  (CL) analysis. SNPs interact with one another.
+    -il    Independent loci (IL) analysis. Each SNP is treated independent of others.
+    -cl    Collective loci  (CL) analysis. SNPs interact with one another.
 
 These two analysis options are described in detail in [IL](wiki/IL) and [CL](wiki/CL).
 
