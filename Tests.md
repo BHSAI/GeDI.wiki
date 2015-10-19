@@ -27,9 +27,9 @@ These calculations are parallized; each single-SNP and interaction calculations 
 
 To estimate interaction p-values, one can first perform the q_ij calculation above, and then sample the null distribution using bootstrap resampling:
 
-     $ gedi -cl --bfile file --pcut 1 -genotypic -boot --nseed 1 -qij
+     $ gedi -cl --bfile file --pcut 1 -genotypic -boot --seed 1 -qij
 
-where -boot causes the phenotypes of individuals to be shuffled randomly. The "--nseed 1" option sets the random number seed (positive integer). This process needs to be repeated many times to construct the null distribution of each q_ij value. One can use a shell script varying the argument of --nseed like this:
+where -boot causes the phenotypes of individuals to be shuffled randomly. The "--seed 1" option sets the random number seed (positive integer). This process needs to be repeated many times to construct the null distribution of each q_ij value. One can use a shell script varying the argument of --nseed like this:
 
      $!/bin/bash
      set n=1
