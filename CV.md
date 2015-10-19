@@ -53,7 +53,7 @@ Because the SNP selection will be based on parameter file, p-value cutoff is not
 More often, one has a single data set and wishes to perform cross-validation using training and test sub-samples. To do this, simply omit the option "--par file.par":
 
     $ gedi -il -pr --bfile file --pcut 1e-20
-    $ gedi -cl -pr --bfile file --pcut 1e-10
+    $ gedi -cl -pr --bfile file --pcut 1e-10 -genotypic
 
 In cross-validation, case and control samples are divided into _k_ ("multiplicity") equal subsets, from which _k_ training/test set pairs are formed:
 
