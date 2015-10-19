@@ -77,7 +77,7 @@ One can use logistic regression for CL inference by specifying
 
     -lr
 
-This option behaves the same way as PL/EE (also using lambda). 
+This option behaves the same way as PL/EE (also using lambda). LR will in general be faster than DDA but less accurate.
 
 ***
 [Up](Home)
