@@ -34,7 +34,7 @@ where -boot causes the phenotypes of individuals to be shuffled randomly. The "-
      $!/bin/bash
      set n=1
      while [ $n -le 100 ]; do
-       $ gedi -cl --bfile file --pcut 1 -boot --nseed ${n} -qij
+       $ gedi -cl --bfile file --pcut 1 -boot --seed ${n} -qij
        $ mv gedi.qij gedi_${n}.qij
      done
 
