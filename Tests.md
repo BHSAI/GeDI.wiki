@@ -51,3 +51,5 @@ Note the use of "--pcut 1"; this is to insist that GeDI select all supplied SNPs
 
 ***
 [Up](Home)
+
+[Next](Examples)
