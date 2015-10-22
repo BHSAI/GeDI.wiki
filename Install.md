@@ -1,14 +1,10 @@
 ##1. Installation
 
-The program can be downloaded from GeDI homepage, <http://github.com/hjwoo/GeDI>.
+The program can be downloaded from GeDI homepage, <http://github.com/hjwoo/GeDI>. There is a Linux 64bit execuitable at
 
-On Linux/Unix machines, the package can be unzipped and compiled as follows:
+    gedi_v1.0/bin/gedi_linux_x86
 
-    $ gunzip gedi_v1.0.tar.gz
-    $ tar xvf gedi_v1.0.tar
-
-This will create a directory "gedi_v1.0." Compilation requires a C++ compiler (e.g., g++) and GNU Scientific library [(GSL)](http://www.gnu.org/software/gsl/). 
-See [here](gsl) for a quick recipe of GSL installation.
+Compilation requires a C++ compiler (e.g., g++) and GNU Scientific library [(GSL)](http://www.gnu.org/software/gsl/). See [here](gsl) for a quick recipe of GSL installation.
 
 In most cases, compilation should work with
 
